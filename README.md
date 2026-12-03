@@ -5,7 +5,7 @@ Windows Server commands rebuilt in batch: netdom, oclist, ocsetup, SConfig, scre
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.1.1 |
 | category | compat |
 | bin | `netdom` `oclist` `ocsetup` `SConfig` `scregedit` `ServerManagerCmd` `srvinfo` |
 | shim | no |
